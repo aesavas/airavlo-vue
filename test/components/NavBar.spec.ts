@@ -15,6 +15,6 @@ describe("Navbar component", () => {
 
     expect(logo.text()).toBe("✈️ Airavlo")
     expect(sourceCode.text()).toBe("Source Code")
-    expect(sourceCode.attributes("href")).toBe("https://github.com/aliemresavas/airavlo-vue")
+    expect(sourceCode.attributes("href")).toBe("https://github.com/aesavas/airavlo-vue")
   })
 })
